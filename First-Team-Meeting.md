@@ -10,6 +10,7 @@ Straight from the roadmap:
 
 •	Can we count on you to complete your twice weekly check-ins?
 
+
 **# 2. Project Scope**
 
 •	MVP functionalities
@@ -17,6 +18,7 @@ Straight from the roadmap:
 •	Extra features
 
 •	Deadlines
+
 
 **# 3. Project Management**
 
@@ -28,11 +30,13 @@ Straight from the roadmap:
 
 •	Communication
 
+
 **# 4. Tech stack**
 
 •	Style guide (prettier, eslint)
 
 •	CSS (Preprocessors, Grid, etc.)
+
 
 **# 5. Anything else?**
 
