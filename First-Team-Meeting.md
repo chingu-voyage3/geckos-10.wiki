@@ -1,4 +1,6 @@
-**# 1. Expectations**
+##  1. Expectations
+
+Might be nice to start with a short introduction of ourselves what we do, etc.
 
 Straight from the roadmap:
 
@@ -11,7 +13,7 @@ Straight from the roadmap:
 •	Can we count on you to complete your twice weekly check-ins?
 
 
-**# 2. Project Scope**
+## 2. Project Scope
 
 •	MVP functionalities
 
@@ -20,7 +22,7 @@ Straight from the roadmap:
 •	Deadlines
 
 
-**# 3. Project Management**
+## 3. Project Management
 
 •	Tools (GitHub wiki, project board, etc)
 
@@ -31,12 +33,12 @@ Straight from the roadmap:
 •	Communication
 
 
-**# 4. Tech stack**
+## 4. Tech stack
 
 •	Style guide (prettier, eslint)
 
-•	CSS (Preprocessors, Grid, etc.)
+•	CSS (Preprocessors, Grid, et#c.)
 
 
-**# 5. Anything else?**
+## 5. Anything else?
 
