@@ -39,6 +39,10 @@ Straight from the roadmap:
 
 •	CSS (Preprocessors, Grid, et#c.)
 
+•	React and Redux for components and managing state
+
+•	Firebase for managing users and oAuth
+
 
 ## 5. Anything else?
 
