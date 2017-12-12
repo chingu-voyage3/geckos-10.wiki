@@ -6,8 +6,10 @@
 
 ## 2. Project Design
 * [Turtles Tab](https://medium.com/chingu/turtlestab-chrome-extension-a-chingu-voyage-2-project-97d5b664d2fd)
+** [Infinity New Tab](https://chrome.google.com/webstore/detail/infinity-new-tab/dbfmnekepjoapopniengjbcpnbljalfg)
 * [New Tab Clock](https://chrome.google.com/webstore/detail/new-tab-clock/ljpapphpgkmigobbbakmnfoohclifanm)
 * [Arch Daily New Tab](https://chrome.google.com/webstore/detail/archdaily-new-tab/lbokmpfckpapgecocdjhlgenajjemcdn?hl=en)
+* [Timelapse](https://chrome.google.com/webstore/detail/timelapse/iacofhadddjkdledbjepchdolhamnjfl)
 * Other ideas?
 
 ## 3. Features
