@@ -21,7 +21,7 @@
 * Task List
 
 ## 4. First Sprint
-* Deadlines (every 11 days - first one due 20th, second starts 21st)
+* Deadlines (every 11 days - first one due 18th, second starts 21st)
 * Coordinate and Assign Tasks
 * [GitHub Issues](https://guides.github.com/features/issues/)
 
