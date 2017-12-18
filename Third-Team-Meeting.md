@@ -35,7 +35,7 @@ What do the MVPs of each of these features look like? Add to this list!
 * Update/add to calendar
 * Share
 ## Weather
-### Feature Setup - Weather API
+1. ### Feature Setup - Weather API
 * Getting geolocation information into Redux store
 * Which weather api?
 * Axios? Xhr request?
