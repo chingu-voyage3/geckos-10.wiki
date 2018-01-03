@@ -13,21 +13,18 @@
 * What features should we add? Unit Conversion? Bookmarks? News feed?
 * What needs to be fixed or changed?
 
-## OAuth into redux
+## OAuth into redux - Luc 
 * Need to get uid to read database
-## Social Media Feed - 
-### Linking Facebook with Twitter
-* Choosing between Facebook, Twitter, or both
-### Feature Setup - Twitter
-* Who will register the app?
-* Getting feed items
-* Render a list
-### Expected features for first sprint
-* Pull feed
-* Sort feed
-* Post
-* Share
-* Refresh after a period of time
+## Weather - Demir
+* How to use HTML5 Geolocation API
+* 5 day forecast
+* Icons for weather (static or animated)
+
+## Facebook Feed - Cara
+* Object attachments
+* Redirect to Facebook? 
+* Posting to Facebook
+* Grabbing older posts
 
 ## Calendar Feed - Luc
 * Update/delete to calendar
