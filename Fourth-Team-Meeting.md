@@ -13,6 +13,8 @@
 * What features should we add? Unit Conversion? Bookmarks? News feed?
 * What needs to be fixed or changed?
 
+## OAuth into redux
+* Need to get uid to read database
 ## Social Media Feed - 
 ### Linking Facebook with Twitter
 * Choosing between Facebook, Twitter, or both
