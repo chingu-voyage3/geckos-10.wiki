@@ -32,7 +32,7 @@
 ## Calendar - Luc
 * All day feature
 * Set time and date to current time and date
-## Linking Social Media Accounts 
+## Linking Social Media Accounts - Cara
 * Link with popup
 * Logout with Facebook
 
