@@ -13,9 +13,15 @@
 * What features should we add? Should we add any?
 * What needs to be fixed or changed?
 
-## Styling 
+## Gh Pages Routing
+## Styling - Luc 
 * What do we want our app to look like?
-## Converting to Chrome Extension
+* Calendar Toasts/required
+* Responsive Design
+* Icons in middle and slide down
+* Splash Screen with Login
+* Name the app
+## Converting to Chrome Extension - Adam
 * How do we do this?
 * Medium article
 ## Weather - Demir
@@ -23,10 +29,15 @@
 * 5 day forecast
 * Icons for weather (static or animated)
 ## Facebook Feed - Cara
-
+## Calendar - Luc
+* All day feature
+* Set time and date to current time and date
+## Linking Social Media Accounts 
+* Link with popup
+* Logout with Facebook
 
 # 4. Next Sprint
-* Deadline -  January 14th -
+* Deadline -  January 14th - Bonus sprint ! 
 * Final sprint - What is our MVP going to look like?
 * Coordinate and Assign Tasks - Who wants to do what?
 
