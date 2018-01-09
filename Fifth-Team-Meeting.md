@@ -14,7 +14,10 @@
 * What needs to be fixed or changed?
 
 ## Styling 
+* What do we want our app to look like?
 ## Converting to Chrome Extension
+* How do we do this?
+* Medium article
 ## Weather - Demir
 * How to use HTML5 Geolocation API
 * 5 day forecast
